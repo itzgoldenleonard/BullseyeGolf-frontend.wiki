@@ -1,0 +1,1 @@
+The frontend is written with sveltekit beta version `next`. It is already configured to be deployed on cloudflare pages, but it can easily be set up to be self hosted or deployed on other platforms. See the sveltekit documentation for details of how to do that: <https://kit.svelte.dev/docs/adapters>
